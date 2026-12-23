@@ -1,21 +1,23 @@
-# Next.js template
+# Genjutsu Studio
 
-This is a Next.js template with shadcn/ui.
+Live-action VFX illusion studio built on the [Higgsfield Studio](https://open.higgsfield.ai) template.
 
-## Adding components
+## Features
 
-To add components to your app, run the following command:
+- **30 Video Models & 8 Image Models**: Full Higgsfield catalog (`Seedance`, `Kling 3.0`, `Kling Motion Control`, `Wan 3.0`, `Soul 2`, `Flux`, `MiniMax`, `LTX`, `Ideogram`, `Recraft`, and more).
+- **Live-Action VFX Presets**: *Crimson Tsukuyomi*, *Shattered Mirror*, *Crow Dissolve*, and *Ocular Awakening*.
+- **Secure API Key Flow**: Users click **Connect API key** in the sidebar and paste their key from [open.higgsfield.ai/api-keys](https://open.higgsfield.ai/api-keys). Keys are stored in an HTTP-only cookie and never exposed to client bundles.
 
-```bash
-npx shadcn@latest add button
-```
+## Getting Started
 
-This will place the ui components in the `components` directory.
-
-## Using components
-
-To use the components in your app, import them as follows:
-
-```tsx
-import { Button } from "@/components/ui/button";
-```
+1. Install dependencies:
+   ```bash
+   pnpm install
+   ```
+2. Set `HF_API_BASE_URL=https://api.higgsfield.ai` in `.env.local`.
+3. Run the dev server:
+   ```bash
+   pnpm dev
+   ```
+   *(On Windows behind a local/corporate root CA, run with `NODE_OPTIONS="--use-system-ca"`.)*
+4. Open [http://localhost:3000](http://localhost:3000), click **Connect API key**, and paste your Higgsfield API key.
