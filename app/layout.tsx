@@ -23,10 +23,10 @@ const plexMono = IBM_Plex_Mono({
   display: "swap",
 })
 
-// Replace with the product's own identity when adapting the scaffold.
 export const metadata: Metadata = {
-  title: "Studio",
-  description: "Generate images and video with Higgsfield models.",
+  title: "Genjutsu Studio",
+  description:
+    "Live-action VFX illusion studio powered by Higgsfield image and video models.",
 }
 
 export const viewport: Viewport = { themeColor: "#131416" }

@@ -62,15 +62,14 @@ import { useRuns } from "@/lib/studio/use-runs"
  * Explore / My Projects section, and the UserGenerations feed.
  */
 
-// PLACEHOLDER ASSETS — replaced by the app's real outputs as soon as there are three.
 const HERO_FALLBACKS = [
-  "/presets/placeholder-2.svg",
-  "/presets/placeholder-1.svg",
-  "/presets/placeholder-3.svg",
+  "/presets/shattered-mirror.jpg",
+  "/presets/crimson-tsukuyomi.jpg",
+  "/presets/crow-dissolve.jpg",
 ] as const
 
 const HERO_GLOW =
-  "radial-gradient(60% 80% at 50% 0%, rgba(160,164,170,0.14) 0%, rgba(160,164,170,0.05) 42%, transparent 72%)"
+  "radial-gradient(60% 80% at 50% 0%, rgba(220,38,38,0.18) 0%, rgba(153,27,27,0.06) 42%, transparent 72%)"
 const HERO_DOTS = "radial-gradient(rgba(255,255,255,0.2) 1px, transparent 1px)"
 const HERO_DOTS_MASK =
   "radial-gradient(55% 70% at 50% 0%, #000 0%, rgba(0,0,0,0.35) 45%, transparent 75%)"

@@ -3,10 +3,10 @@
 
 import type { KeyboardEvent, ReactNode } from "react"
 import {
-  BatteryFull,
-  Calendar,
-  House,
-  WandSparkles,
+  Eye,
+  Feather,
+  Moon,
+  Sparkles,
   type LucideIcon,
 } from "lucide-react"
 
@@ -20,13 +20,11 @@ import { cn } from "@/lib/utils"
  * `ExamplePresets`.
  */
 
-// PLACEHOLDER ASSETS — demo art in /presets/*.svg. An adapted app replaces
-// every template with bespoke, app-specific examples and real preview media.
 const THUMBS = [
-  "/presets/placeholder-1.svg",
-  "/presets/placeholder-2.svg",
-  "/presets/placeholder-3.svg",
-  "/presets/placeholder-4.svg",
+  "/presets/crimson-tsukuyomi.jpg",
+  "/presets/shattered-mirror.jpg",
+  "/presets/crow-dissolve.jpg",
+  "/presets/ocular-awakening.jpg",
 ] as const
 
 export interface TemplateItem {
@@ -45,51 +43,50 @@ export interface TemplateItem {
   settings?: Record<string, unknown>
 }
 
-// PLACEHOLDER content — replace when adapting.
 export const TEMPLATES: TemplateItem[] = [
   {
-    id: "product-hero",
-    title: "Product hero shot",
-    subtitle: "Studio lighting, larger than life",
-    category: "commercial",
+    id: "crimson-tsukuyomi",
+    title: "Crimson Tsukuyomi",
+    subtitle: "Blood eclipse & inverted shadows",
+    category: "genjutsu",
     kind: "video",
     images: [THUMBS[0], THUMBS[1], THUMBS[2]],
-    icon: BatteryFull,
+    icon: Moon,
     prompt:
-      "Cinematic product hero shot on a dark studio backdrop, slow orbit, soft rim light, dust particles catching the light.",
+      "Live-action cinema shot, lone figure on a rain-slicked Tokyo rooftop at night as the sky fractures into a blood-crimson eclipse, inverted shadows stretching across wet concrete, floating red embers, anamorphic lens flare, 35mm film grain.",
   },
   {
-    id: "ugc-review",
-    title: "UGC review",
-    subtitle: "Handheld, creator-style",
-    category: "ugc",
+    id: "shattered-mirror",
+    title: "Shattered Mirror",
+    subtitle: "Dimensional obsidian glass fracture",
+    category: "genjutsu",
     kind: "video",
-    images: [THUMBS[1], THUMBS[3], THUMBS[0]],
-    icon: WandSparkles,
+    images: [THUMBS[1], THUMBS[2], THUMBS[0]],
+    icon: Sparkles,
     prompt:
-      "Handheld creator-style review filmed on a phone in a sunny kitchen, natural light, casual framing, subtle camera shake.",
+      "Live-action VFX shot of reality splintering like black obsidian glass in mid-air around a person in a dark coat, crimson light bleeding through dimensional cracks, slow-motion shards suspended in rain, photorealistic, high contrast.",
   },
   {
-    id: "editorial-still",
-    title: "Editorial still",
-    subtitle: "Magazine-grade key visual",
-    category: "commercial",
-    kind: "image",
-    images: [THUMBS[2], THUMBS[0], THUMBS[1]],
-    icon: Calendar,
+    id: "crow-dissolve",
+    title: "Crow Dissolve",
+    subtitle: "Silhouette into black crows & embers",
+    category: "genjutsu",
+    kind: "video",
+    images: [THUMBS[2], THUMBS[0], THUMBS[3]],
+    icon: Feather,
     prompt:
-      "Editorial fashion still, 85mm, shallow depth of field, muted palette, single hard light from the left.",
+      "Live-action VFX frame of a standing silhouette dissolving into a swirling swarm of pitch-black crows and glowing crimson embers in a misty neon alley at night, volumetric fog, 24fps cinema.",
   },
   {
-    id: "lifestyle-home",
-    title: "Lifestyle at home",
-    subtitle: "Warm three-shot story",
-    category: "ugc",
+    id: "ocular-awakening",
+    title: "Ocular Awakening",
+    subtitle: "Crimson sigil iris macro VFX",
+    category: "genjutsu",
     kind: "image",
-    images: [THUMBS[3], THUMBS[2], THUMBS[0]],
-    icon: House,
+    images: [THUMBS[3], THUMBS[0], THUMBS[1]],
+    icon: Eye,
     prompt:
-      "Warm lifestyle photo of a couple at home in the evening, lamp light, film grain, candid moment.",
+      "Extreme macro live-action VFX close-up of a human eye reflecting a spinning crimson geometric sigil in the iris, subtle red energy wisps, dark moody studio lighting, photorealistic skin texture, 85mm macro.",
   },
 ]
 
